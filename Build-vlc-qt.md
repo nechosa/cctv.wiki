@@ -16,7 +16,7 @@
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/07.png)
 8. Нажать кнопку Configure 
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/08.png)
-9 Таблица конфигурации
+9. Таблица конфигурации
 
 <table>
 <tr><td>Name</td><td>Value</td><td>Пояснение</td></tr>
@@ -39,7 +39,7 @@
 <tr><td>WITH_ANGLE</td><td>false</td><td>...</td></tr>
 <tr><td>WITH_GLES</td><td>false</td><td>...</td></tr>
 </table>
-1.0. Вывод консоли при конфигурации
+10. Вывод консоли при конфигурации
 <p>VLC-Qt: You are compiling libvlc-qt 0.11.0</p>
 <p>VLC-Qt: Build with Qt5</p>
 <p>VLC-Qt: Build with Angle: OFF</p>
@@ -50,11 +50,11 @@
 <p>VLC-Qt: Build statically: OFF</p>
 <p>VLC-Qt: Build tests: ON</p>
 <p>Configuring done</p>
-1.1. Нажать Generate
+11. Нажать Generate
 Generating done
-1.2. Зайти в папку C:/Users/client/Desktop/vlc-qt-master/build
+12. Зайти в папку C:/Users/client/Desktop/vlc-qt-master/build
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/09.png)
-1.3. Написать mingw32-make и Нажать Enter
-1.4. Начало компиляции
-1.5. Конец компиляции
-1.6. mingw32-make install
+13. Написать mingw32-make и Нажать Enter
+14. Начало компиляции
+15. Конец компиляции
+16. mingw32-make install
