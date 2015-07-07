@@ -7,7 +7,9 @@
 4. Открыть cmake-gui в консоли
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/04.png)
 5. cmake версия 3.1.1
+<p>
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/05.png)
+</p>
 6. Указать исходники vlc-qt + создать папку  build
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/06.png)
 7. Выбрать Mingw Makefiles
