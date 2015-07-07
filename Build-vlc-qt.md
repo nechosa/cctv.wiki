@@ -55,6 +55,11 @@ Generating done
 1.2. Зайти в папку C:/Users/client/Desktop/vlc-qt-master/build
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/09.png)
 1.3. Написать mingw32-make и Нажать Enter
+![Qt](https://github.com/nechosa/cctv/blob/master/windows/10.png)
 1.4. Начало компиляции
+![Qt](https://github.com/nechosa/cctv/blob/master/windows/11.png)
 1.5. Конец компиляции
+![Qt](https://github.com/nechosa/cctv/blob/master/windows/12.png)
 1.6. mingw32-make install
+![Qt](https://github.com/nechosa/cctv/blob/master/windows/13.png)
+![Qt](https://github.com/nechosa/cctv/blob/master/windows/14.png)
