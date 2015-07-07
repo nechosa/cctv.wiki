@@ -27,6 +27,8 @@
 <tr><td>GCC_EH_METHOD</td><td>dw2</td><td>...</td></tr>
 <tr><td>GIT	</td><td>...</td><td>Путь к Git</td></tr>
 <tr><td>LIBVLCCORE_LIBRARY</td><td>C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll</td><td>Путь к ядру библиотеки vlc</td></tr>
+<tr><td>LIBVLC_INCLUDE_DIR</td><td>C:/Program Files (x86)/VideoLAN/VLC/sdk/include</td><td>Путь к хедерам vlc</td></tr>
+<tr><td>LIBVLC_ LIBRARY</td><td>C:/Program Files (x86)/vlc-qt/bin/libvlc.dll</td><td>Путь к библиотекам vlc</td></tr>
 </table>
 
 LIBVLC_INCLUDE_DIR	c:/Program Files (x86)/VideoLAN/VLC/sdk/include	Путь к хедерам vlc
