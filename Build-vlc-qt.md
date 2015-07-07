@@ -1,6 +1,6 @@
 1. Скачать https://github.com/vlc-qt/vlc-qt
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/01.png)
-2. Открыть Qt5.3.0 for Desktop (MinGW 4.8 32 bit) от имени Администратора
+1. 2. Открыть Qt5.3.0 for Desktop (MinGW 4.8 32 bit) от имени Администратора
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/02.png)
 3. Найти cmake-gui
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/03.png)
