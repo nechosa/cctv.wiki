@@ -18,14 +18,17 @@
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/08.png)
 1.9 Таблица конфигурации
 
-<table><td><tr>Name</tr><tr>Value</tr><tr>Пояснение</tr></td></table>
-BUILD_TESTS	true	флаг компиляции тестов
-СMAKE_BUILD_TYPE	Release	Debug, Release, Debug and Release
-CMAKE_GNUUtoMS		хз
-CMAKE_INSTALL_PREFIX	C:/Program Files (x86)/vlc-qt	папка куда поставятся бинарник, либы и хедеры
-GCC_EH_METHOD	dw2	хз
-GIT	PATH	Путь к Git
-LIBVLCCORE_LIBRARY	C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll	Путь к ядру библиотеки vlc 
+<table>
+<tr><td>Name</td><td>Value</td><td>Пояснение</td></tr>
+<tr><td>BUILD_TESTS</td><td>true	</td><td>флаг компиляции тестов</td></tr>
+<tr><td>СMAKE_BUILD_TYPE</td><td>Debug, Release, Debug and Release</td><td></td></tr>
+<tr><td>CMAKE_GNUUtoMS</td><td>...</td><td>...</td></tr>
+<tr><td>CMAKE_INSTALL_PREFIX</td><td>C:/Program Files (x86)/vlc-qt</td><td>папка куда поставятся бинарник, либы и хедеры</td></tr>
+<tr><td>GCC_EH_METHOD</td><td>dw2</td><td>...</td></tr>
+<tr><td>GIT	</td><td>...</td><td>Путь к Git</td></tr>
+<tr><td>LIBVLCCORE_LIBRARY</td><td>C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll</td><td>Путь к ядру библиотеки vlc</td></tr>
+</table>
+
 LIBVLC_INCLUDE_DIR	c:/Program Files (x86)/VideoLAN/VLC/sdk/include	Путь к хедерам vlc
 LIBVLC_ LIBRARY	C:/Program Files (x86)/vlc-qt/bin/libvlc.dll	Путь к библиотекам vlc
 Qt5Core_Dir	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Core	
