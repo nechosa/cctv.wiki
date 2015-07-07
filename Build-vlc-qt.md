@@ -39,23 +39,22 @@
 <tr><td>WITH_ANGLE</td><td>false</td><td>...</td></tr>
 <tr><td>WITH_GLES</td><td>false</td><td>...</td></tr>
 </table>
-
-10 Вывод консоли при конфигурации
-VLC-Qt: You are compiling libvlc-qt 0.11.0
-VLC-Qt: Build with Qt5
-VLC-Qt: Build with Angle: OFF
-VLC-Qt: Build with OpenGL ES2: OFF
-Found LibVLC include-dir path: c:/Program Files (x86)/VideoLAN/VLC/sdk/include
-Found LibVLC library path:C:/Program Files (x86)/vlc-qt/bin/libvlc.dll
-Found LibVLCcore library path:C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll
-VLC-Qt: Build statically: OFF
-VLC-Qt: Build tests: ON
-Configuring done
-1.11 Нажать Generate
+10. Вывод консоли при конфигурации
+<p>VLC-Qt: You are compiling libvlc-qt 0.11.0</p>
+<p>VLC-Qt: Build with Qt5</p>
+<p>VLC-Qt: Build with Angle: OFF</p>
+<p>VLC-Qt: Build with OpenGL ES2: OFF</p>
+<p>Found LibVLC include-dir path: c:/Program Files (x86)/VideoLAN/VLC/sdk/include</p>
+<p>Found LibVLC library path:C:/Program Files (x86)/vlc-qt/bin/libvlc.dll</p>
+<p>Found LibVLCcore library path:C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll</p>
+<p>VLC-Qt: Build statically: OFF</p>
+<p>VLC-Qt: Build tests: ON</p>
+<p>Configuring done</p>
+11. Нажать Generate
 Generating done
-1.12 Зайти в папку C:/Users/client/Desktop/vlc-qt-master/build
+12. Зайти в папку C:/Users/client/Desktop/vlc-qt-master/build
 ![Qt](https://github.com/nechosa/cctv/blob/master/windows/09.png)
-1.13 Написать mingw32-make и Нажать Enter
-1.14 Начало компиляции
-1.15 Конец компиляции
-1.16 mingw32-make install
+13. Написать mingw32-make и Нажать Enter
+14. Начало компиляции
+15. Конец компиляции
+16. mingw32-make install
