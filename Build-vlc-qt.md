@@ -29,17 +29,13 @@
 <tr><td>LIBVLCCORE_LIBRARY</td><td>C:/Program Files (x86)/vlc-qt/bin/libvlccore.dll</td><td>Путь к ядру библиотеки vlc</td></tr>
 <tr><td>LIBVLC_INCLUDE_DIR</td><td>C:/Program Files (x86)/VideoLAN/VLC/sdk/include</td><td>Путь к хедерам vlc</td></tr>
 <tr><td>LIBVLC_ LIBRARY</td><td>C:/Program Files (x86)/vlc-qt/bin/libvlc.dll</td><td>Путь к библиотекам vlc</td></tr>
+<tr><td>Qt5Core_Dir</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Core</td><td>...</td></tr>
+<tr><td>Qt5Gui_Dir</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Gui</td><td>...</td></tr>
+<tr><td>Qt5Network</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Network</td><td>...</td></tr>
+<tr><td>Qt5Qml</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Qml</td><td>...</td></tr>
+<tr><td>Qt5Quick</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Quick</td><td>...</td></tr>
+<tr><td>Qt5Widgets</td><td>C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Widgets</td><td>...</td></tr>
+<tr><td>Static	</td><td>false</td><td>...</td></tr>
+<tr><td>WITH_ANGLE</td><td>false</td><td>...</td></tr>
+<tr><td>WITH_GLES</td><td>false</td><td>...</td></tr>
 </table>
-
-LIBVLC_INCLUDE_DIR	c:/Program Files (x86)/VideoLAN/VLC/sdk/include	Путь к хедерам vlc
-LIBVLC_ LIBRARY	C:/Program Files (x86)/vlc-qt/bin/libvlc.dll	Путь к библиотекам vlc
-Qt5Core_Dir	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Core	
-Qt5Gui_Dir	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Gui	
-Qt5Network	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Network	
-Qt5Qml	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Qml	
-Qt5Quick	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Quick	
-Qt5Widgets	C:/Qt/Qt5.3.0/5.3/mingw482_32/lib/cmake/Qt5Widgets	
-Static	false	
-WITH_ANGLE	false	
-WITH_GLES	false	
-
